@@ -1,0 +1,9 @@
+﻿data/
+data_description.txt
+sample_submission.csv
+test.csv
+train.csv
+models/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
